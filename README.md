@@ -1,4 +1,4 @@
-# Beyond the Code — Shivani K's Portfolio
+# Shivani K | Data Science Portfolio
 
 A responsive personal portfolio for **Shivani K — Data Science Student | Aspiring Data Analyst**.
 
